@@ -1,0 +1,38 @@
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Environments
+.env
+.env.*
+venv/
+env/
+.venv/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Database files
+*.sqlite3
+
+# VSCode / JetBrains
+.vscode/
+.idea/
+
+# Migrations (optional to ignore compiled caches)
+alembic/versions/__pycache__/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# coverage
+htmlcov/
+.coverage
+coverage.xml
